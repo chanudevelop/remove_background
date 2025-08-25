@@ -1,0 +1,8 @@
+boto3
+requests
+Pillow
+pandas
+openpyxl
+tqdm
+tenacity
+python-dotenv
